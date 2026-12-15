@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Xuan Li — Biomolecular &amp; Cellular Discovery, Evolutionary Search, and Safety-Aware Agents">
+  <defs>
+    <radialGradient id="glowDark" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#e56f59" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#82b8b2" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#121210" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm Obsidian Dark canvas with whisper hairline border -->
+  <rect x="0.5" y="0.5" width="879" height="219" rx="10" fill="#121210" stroke="#272521" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="218" rx="9.5" fill="url(#glowDark)"/>
+
+  <!-- Right-side Living-ASCII DNA Double Helix & Virtual Cell Motif (vectorized, Camo-safe) -->
+  <g transform="translate(26, 0)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" dominant-baseline="central">
+    <!-- Subtle ambient specks -->
+    <g fill="#98948a" opacity="0.28" font-size="11">
+      <text x="548" y="34">·</text><text x="590" y="28">/</text><text x="642" y="24">·</text>
+      <text x="720" y="26">\</text><text x="822" y="36">·</text><text x="536" y="182">·</text>
+      <text x="612" y="192">—</text><text x="760" y="196">·</text><text x="844" y="186">/</text>
+    </g>
+
+    <!-- Virtual Cell 1 (upper right) -->
+    <g fill="#94c2b8" font-size="11" font-weight="600" opacity="0.62">
+      <text x="794" y="34">—</text><text x="812" y="38">\</text><text x="826" y="50">\</text>
+      <text x="832" y="68">|</text><text x="826" y="86">/</text><text x="812" y="98">/</text>
+      <text x="794" y="102">—</text><text x="776" y="98">\</text><text x="762" y="86">\</text>
+      <text x="756" y="68">|</text><text x="762" y="50">/</text><text x="776" y="38">/</text>
+    </g>
+    <g fill="#94c2b8" font-size="9" opacity="0.38">
+      <text x="794" y="54">·</text><text x="808" y="68">:</text><text x="794" y="82">·</text><text x="780" y="68">:</text>
+    </g>
+    <text x="794" y="68" fill="#e56f59" font-size="13" font-weight="700" opacity="0.90">◎</text>
+
+    <!-- Virtual Cell 2 (lower right) -->
+    <g fill="#94c2b8" font-size="10" font-weight="600" opacity="0.50">
+      <text x="810" y="142">—</text><text x="824" y="148">\</text><text x="830" y="162">|</text>
+      <text x="824" y="176">/</text><text x="810" y="182">—</text><text x="796" y="176">\</text>
+      <text x="790" y="162">|</text><text x="796" y="148">/</text>
+    </g>
+    <text x="810" y="162" fill="#82b8b2" font-size="11" font-weight="700" opacity="0.74">o</text>
+
+    <!-- Intercellular signaling vesicle -->
+    <text x="806" y="122" fill="#e56f59" font-size="12" font-weight="700" opacity="0.80">*</text>
+    <text x="802" y="112" fill="#e56f59" font-size="10" opacity="0.45">·</text>
+
+    <!-- Base-pair rungs -->
+    <g font-size="10" opacity="0.46">
+      <text x="580" y="162" fill="#e56f59">=</text><text x="594" y="170" fill="#82b8b2">·</text>
+      <text x="614" y="138" fill="#e56f59">—</text><text x="626" y="146" fill="#82b8b2">—</text>
+      <text x="668" y="102" fill="#e56f59">=</text><text x="682" y="110" fill="#82b8b2">=</text>
+      <text x="702" y="78" fill="#e56f59">—</text><text x="716" y="86" fill="#82b8b2">·</text>
+      <text x="744" y="48" fill="#e56f59">·</text><text x="756" y="54" fill="#82b8b2">—</text>
+    </g>
+
+    <!-- Back strand (luminous sage-teal) -->
+    <g fill="#82b8b2" font-size="12" font-weight="600">
+      <text x="556" y="182" opacity="0.34">:</text>
+      <text x="572" y="176" opacity="0.60">/</text>
+      <text x="592" y="174" opacity="0.82">T</text>
+      <text x="612" y="166" opacity="0.72">/</text>
+      <text x="630" y="150" opacity="0.50">:</text>
+      <text x="646" y="128" opacity="0.44">/</text>
+      <text x="664" y="106" opacity="0.78">G</text>
+      <text x="684" y="96" opacity="0.86">/</text>
+      <text x="704" y="92" opacity="0.76">C</text>
+      <text x="724" y="82" opacity="0.56">/</text>
+      <text x="742" y="64" opacity="0.40">:</text>
+      <text x="758" y="44" opacity="0.54">/</text>
+    </g>
+
+    <!-- Front strand (warm terracotta) -->
+    <g fill="#e56f59" font-size="13" font-weight="700">
+      <text x="562" y="158" opacity="0.46">/</text>
+      <text x="580" y="150" opacity="0.78">A</text>
+      <text x="598" y="144" opacity="0.86">/</text>
+      <text x="618" y="138" opacity="0.66">:</text>
+      <text x="636" y="126" opacity="0.50">/</text>
+      <text x="652" y="114" opacity="0.92">#</text>
+      <text x="670" y="106" opacity="1.0">C</text>
+      <text x="690" y="92" opacity="0.96">#</text>
+      <text x="706" y="72" opacity="0.90">G</text>
+      <text x="722" y="54" opacity="0.72">/</text>
+      <text x="738" y="42" opacity="0.56">A</text>
+      <text x="754" y="34" opacity="0.38">:</text>
+    </g>
+  </g>
+
+  <!-- Left Editorial Masthead -->
+  <g transform="translate(36, 34)">
+    <rect width="28" height="28" rx="6" fill="#1d1c19" stroke="#2d2b26" stroke-width="1"/>
+    <text x="12.5" y="18.5" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="13.5" font-weight="600" fill="#f3f0e8" letter-spacing="-0.4">XL</text>
+    <circle cx="22.8" cy="19.5" r="2" fill="#e56f59"/>
+  </g>
+  <text x="76" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#8e8a80">HKBU · TMLR GROUP · PH.D. STUDENT</text>
+
+  <!-- Monumental Serif Name -->
+  <text x="36" y="108" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="40" font-weight="500" letter-spacing="-0.8" fill="#f3f0e8">Xuan Li</text>
+  <text x="194" y="106" font-family="'Songti SC', 'Noto Serif CJK SC', Georgia, serif" font-size="18" font-weight="500" letter-spacing="1.8" fill="#8e8a80">李烜</text>
+
+  <!-- Concise scientific identity -->
+  <text x="36" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" fill="#c9c5bc">
+    Biomolecular &amp; Cellular Discovery · Evolutionary Search · Safe Agents
+  </text>
+
+  <!-- Live Now anchor line -->
+  <circle cx="42" cy="176" r="3.2" fill="#e56f59"/>
+  <text x="53" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#f3f0e8" font-weight="600">NOW</text>
+  <text x="82" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8e8a80">· Exploring virtual cells, gene-drug transfer &amp; verifiable bio-agents.</text>
+</svg>
